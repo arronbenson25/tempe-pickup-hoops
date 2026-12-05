@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sign up to get matched with a pickup basketball game near ASU Tempe that fits your skill level and schedule.">
+    <meta name="keywords" content="join pickup basketball, find a basketball game Tempe, ASU pickup run sign up">
+    <meta name="author" content="Arron Benson">
+    <title>Join a Run | Tempe Pickup Hoops</title>
+    <link rel="stylesheet" href="hoops.css">
+</head>
+<body>
+    <header>
+        <h1>Tempe Pickup Hoops</h1>
+        <p class="tagline">Find a run. Learn the rules. Get next.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courts.html">Courts</a></li>
+            <li><a href="peak-times.html">Peak Times</a></li>
+            <li><a href="etiquette.html">Etiquette</a></li>
+            <li><a href="join.html">Join a Run</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2>Join a Run</h2>
+        <p>Looking for a game but don't know anyone yet? Fill out the form below with your skill level, favorite court, and the times you're free. We'll use it to connect players with similar schedules so nobody has to show up alone.</p>
+
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Player Information</legend>
+
+                <div class="form-row">
+                    <label for="fullname">Name</label>
+                    <input type="text" id="fullname" name="fullname" required>
+                </div>
+
+                <div class="form-row">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-row">
+                    <label for="skill">Skill Level</label>
+                    <select id="skill" name="skill">
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="advanced">Advanced</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <label for="court">Preferred Court</label>
+                    <select id="court" name="court">
+                        <option value="sdfc">Sun Devil Fitness Complex</option>
+                        <option value="daley">Daley Park</option>
+                        <option value="mitchell">Mitchell Park</option>
+                        <option value="kiwanis">Kiwanis Park</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <label for="playtime">Preferred Time</label>
+                    <select id="playtime" name="playtime">
+                        <option value="weekday-evening">Weekday evenings</option>
+                        <option value="weekday-afternoon">Weekday afternoons</option>
+                        <option value="weekend-morning">Weekend mornings</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <label for="comments">Anything else we should know?</label>
+                    <textarea id="comments" name="comments" rows="4"></textarea>
+                </div>
+
+                <div class="form-row">
+                    <input type="submit" value="Sign Me Up">
+                </div>
+            </fieldset>
+        </form>
+
+        <p>Prefer email? Send your name and favorite court to <a href="mailto:abenso20@asu.edu">abenso20@asu.edu</a>.</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Tempe Pickup Hoops &middot; Created by Arron Benson</p>
+        <p>Questions or court tips? <a href="mailto:abenso20@asu.edu">Email us</a></p>
+    </footer>
+</body>
+</html>
